@@ -1,8 +1,12 @@
-# Installing a PyBossa server in a local virtual machine
+# Installing a PyBossa server in an Amazon EC2 virtual machine
 
 N.B. This is just how I do it. Results may vary; all I can guarantee is that what I did resulted in a functioning server and that I’ve documented the process carefully and in detail.
 
 These instructions are based on [the official Pybossa hand-install instructions](http://docs.pybossa.com/en/latest/install.html) with a few added steps that were necessary for it to work on my machine.
+
+Get an amazon instance, get a an ssh keypair (.pem file), and log in using, for example:
+
+    ssh -i "pybossa-keypair.pem" ec2-user@ec2-52-90-82-10.compute-1.amazonaws.com
 
 ## Install a virtual Ubuntu Server machine
 
