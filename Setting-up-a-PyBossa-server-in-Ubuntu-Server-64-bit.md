@@ -6,7 +6,7 @@ These instructions are based on [the official Pybossa hand-install instructions]
 
 Get an amazon instance, get a an ssh keypair (.pem file), and log in using, for example:
 
-    ssh -i "pybossa-keypair.pem" ec2-user@ec2-52-90-82-10.compute-1.amazonaws.com
+    ssh -i "pybossa-keypair.pem" ubuntu@ec2-52-23-255-105.compute-1.amazonaws.com
 
 ## Install a virtual Ubuntu Server machine
 
