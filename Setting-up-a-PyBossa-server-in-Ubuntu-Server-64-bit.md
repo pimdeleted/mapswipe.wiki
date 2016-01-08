@@ -106,7 +106,7 @@ Then there is a list called ALIAS_EXT that has a bunch of items in it; nuke ever
 
 Start up the task worker:
 
-    python app_context_rqworker.py scheduled_jobs super high medium low
+    nohup python app_context_rqworker.py scheduled_jobs super high medium low &
 
 Then call the Pybossa utility that populates the database:
 
@@ -114,11 +114,12 @@ Then call the Pybossa utility that populates the database:
 
 And fire up the server!
 
-    python run.py
+    nohup python run.py &
 
 Now, on your _host_ machine, browse to the URL where the server should to be visible:
 
     http://localhost:5000
+    http://ec2-52-23-255-105.compute-1.amazonaws.com:5000/
 
 With any luck, now you've got a working Pybossa server that you can create an account on, and mess about with creating actual tasks.  However, this server isn't ready to handle an actual user load, for that you need to put it behind an Nginx server to handle real traffic.  That's here: [Deploying PyBossa with nginx and uwsgi](http://docs.pybossa.com/en/latest/nginx.html).
 
