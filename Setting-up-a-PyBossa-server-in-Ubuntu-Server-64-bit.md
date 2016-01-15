@@ -10,11 +10,9 @@ Get an amazon instance, get a an ssh keypair (.pem file), and log in using, for 
 
 ## Install a virtual Ubuntu Server machine
 
-first set up a VM with [Ubuntu 14.04 (trusty) Server 64-bit](http://www.ubuntu.com/download/server) in VirtualBox. When asked what utilities to include during install, tick only the ssh server. I used pybossa as both a hostname and username. 
+first get a cloud server with [Ubuntu 14.04 (trusty) Server 64-bit](http://www.ubuntu.com/download/server).
 
-Once installed, go into the VirtualBox settings for the machine and change the network type from the default NAT to Bridged Adapter. That simplifies accessing it via ssh on the local network; just type ```ifconfig``` into the machine, read the local IP address from the output of ifconfig.
-
-Once the server is installed, ssh into it using ```ssh pybossa@ip.ad.dr.es```. The remainder of the instructions, unless otherwise noted, are entered via ssh on the guest virtual server, not on your host machine.
+Once the server is installed, ssh into it using ```ssh root@ip.ad.dr.es```. The remainder of the instructions, unless otherwise noted, are entered via ssh on the guest virtual server, not on your host machine.
 
 ## Prep the machine with some infrastructure
 
