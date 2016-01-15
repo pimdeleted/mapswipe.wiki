@@ -1,4 +1,4 @@
-# Installing a PyBossa server in an Amazon EC2 virtual machine
+# Installing a PyBossa server in a cloud server
 
 N.B. This is just how I do it. Results may vary; all I can guarantee is that what I did resulted in a functioning server and that I’ve documented the process carefully and in detail.
 
