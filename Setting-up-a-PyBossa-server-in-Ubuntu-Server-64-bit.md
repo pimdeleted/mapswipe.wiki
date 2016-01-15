@@ -87,21 +87,6 @@ Then create a database "pybossa' with user 'pybossa', and exit the postgres user
     createdb pybossa -O pybossa
     exit
 
-
-## Now a horrible hack of a workaround for some bugs
-
-The next few commands will fail with error messages relating to some constants that can't be properly imported for some reason.  I have no idea if those constants are needed for anything, but I removed the imports and didn't seem to suffer any ill effects.  
-
-In env/local/lib/python2.7/site-packages/flask_misaka.py there is a section labelled 
-
-    #import constants for compatibility
-
-It's followed by a bunch of alias assignments. 
-
-In that section, remove all of the aliases after TABLE_HEADER. Be careful of the closing bracket (presumably if removed it will bollix the script).
-
-Then there is a list called ALIAS_EXT that has a bunch of items in it; nuke everything after EXT_TABLES".
-
 ## Ok, carry on.
 
 Start up the task worker:
